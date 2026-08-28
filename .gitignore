@@ -1,2 +1,7 @@
 node_modules/
 *.tsbuildinfo
+
+# Re-include project manifests (global gitignore has "*.json")
+!package.json
+!package-lock.json
+!tsconfig.json
