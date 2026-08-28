@@ -13,8 +13,13 @@ Under the hood it drives the OS-level sandbox engine
 ## Install
 
 ```bash
-pi install npm:pi-codex-modes
+pi install git:github.com/Saerdna/pi-codex-modes
+# or, if you prefer the extensions auto-discovery directory:
+#   git clone https://github.com/Saerdna/pi-codex-modes ~/.pi/agent/extensions/pi-codex-modes
+#   cd ~/.pi/agent/extensions/pi-codex-modes && npm ci
 ```
+
+> Not published to npm yet — `pi install npm:pi-codex-modes` is not available.
 
 Prerequisites:
 
